@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   
+    <meta charset="UTF-8">
+    <!-- Permine mostrar correctamente los  acentos 
+     y carcteres especiales con la letra"ñ" -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Ajusta el area de visulizacion al ancho de la pantalla -->
+    <title>Pagina de Ale/Mis Gustos de la musica,comida y cine </title>
+
+<!--Resume el contenido de la pagina, Google puede usarlo
+ en sus resultados de busqueda-->  
+   <meta name="descripcion"
+    content="Pagina de Ale, donde comparto mis gustos por la Musica,comida,cine
+    Iglesia"
+
+ < !-- name = "keydwords" ayuda a los autores de busqueda a identicar
+        el contenido de la pagina-->
+    <meta name="keywords"
+    content=""Ale. musica, Iglesia,comida,baile-->
+
+    <meta name="copyrigtht" content="0 2026 Alexa Jordan Hurtado.
+    Todos los derechos reservados.">
+
+    <!-- Cargamos el CSS de Bootstrap desde Internet -->
+
+<link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+<!-- Chicos, Bootstrap Icons es una biblioteca que nos
+     permite utilizar iconos sin descargar imágenes.
+     Es independiente de la biblioteca de Bootstrap. -->
+
+<link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<!-- Conectamos nuestro propio archivo CSS -->
+
+ <link rel="stylesheet" href="style.css">
+
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
+</body>
+
+        <div class= "container my-4">
+
+ <!--Contenido de la Pagina, Titulo  Principal de la pagina-->   
+ <header id="inicio"
+ class="bg-dark text-white text-center p-5 rounded-4 shoadow mb-4">
+   <p class="text warming">Mi espacio Personal </p>
+   <h1 class="display-5 fw-bold">
+      Bienvenido a la Pagina  de Ale
+   </h1>
+    <p class="lead">
+        Iglesia,Musica,Peliculas,Natacion
+    </p>
+    <a href="#pasatiempos" class="btn btn-btn-warning">
+         Conoce mis Gustos
+         </a>
+         </header>
+
+<!-- m margen exterior, p margen interior,
+mx centrado horizontal,my centrado vertical -->
+<div class="alert alert-info mt-4 mb-4 p-3" role ="alert">
+¡Bienvenido! Aqui comparto mis gustos por la musica,comida,baile y la iglesia y el cine.
+</div>
+
+<!--href indica la ruta del archivo  al que se quiere navegar 
+id="pastiempos"-->
+<nav class="navbar navbar-expand-lg bg-light mb-4"
+   aria-label="Secciones de la Pagina">
+   <div class= "conteiner-fluid">
+       <!-- href=#inicio lleva el elemento con id="inicio"-->
+       <a class="navbar-brand" href="#inicio"> Pagina de Ale</a>
+
+       <!-- #menu debe de coincidir con el id menu-->
+       <button class="navbar-toggler"
+               type="button"
+               data-bs-toggle="collapse"
+               data-bs-tarjet="#menu"
+               aria-controls="menu"
+               aria-expanded="false"
+               aria-label="Abrir o cerrar menu">
+              <span class="navar-toggler-icon"></span>
+        </button>
+      
+     <div class="collapse navbar-collapse" id="menu">
+       <div class"navbar-nav gap-2">
+          <a href="#pasatiempos" class="btn btn-primary">
+          Mis Pasatiempos
+         </a>
+          <a href="#comidas" class="btn btn-success mb-2">
+              Mis Comidas Favoritas
+         </a>
+         <a href="#planes" class="btn btn-warning mb-2">
+              Mis Planes para desconectarme
+         </a>
+     </div>
+  </div>
+  </div>
+</nav>
+
+ <!--=============== NAVS: ENLACE DE NAVEGACION ==================-->
+ <!-- nav crea una lista de navegacion con Bootstrap-->
+ <!-- Cada enlace lleva a una accion de nuestra pagina-->
+  <ul class="nav">
+
+   <!--nav item representa cada elemento del menu-->
+<li class="nav-item">
+   
+     <!--nav-link da formato al enlace -->
+     <!--href busaca el elementyo que tenga id=#pasatiempos" -->
+     <a class="nav-link active" href="#pasatiempos">
+         Mis Pasatiempos
+    </a>
+    </li>
+
+    <li class="nav-item">
+    <a class="nav-link" href="#comidas">
+       Mis Comidas
+    </a>
+<li class="nav-item">
+   <a class="nav-link" href="#planes">
+   </a>
+</li>
+
+</ul>
+
+ <!--===================PRESENTACION========================>
+     <-- H2 Sirve para crear un Subtitulo -->
+     <h2> Me gusta ir a la Iglesia </h2>
+     <!--H3 Se puede organizar un subtema dentro de H2 -->
+     <h3> De comer me gustan mucho los  Cortes de Carne, Mariscos y las Ensaladas </h3>
+     <!--H4 Se utiliza para subdividir aun mas el contenido en detalles menores-->
+     <h4> Me gusta bailar </h4>
+     <!-- H5  Se usa para agregar  detalles adicionales
+     o informacion especifica-->
+     <h5> Me gusta escuchar musica de Alfredo Olivas,Julion Alvarez y Algunas en Ingles </h5>
+     <!--H6 Se utiliza para notas o detalles 
+     adicionales muy especificos-->
+     <h6>Mis Pasatiempos favoritos es Ver Peliculas y Participar en  La Iglesia </h6>
+
+     <!--======================== CARRUSEL ======================= -->
+     <section class="mt-4">
+     <h2 class="text-primary"> "Mis gustos en imagenes" </h2>
+      <!--El carrusel crea el componente y slide agrega la transaccion 
+         el id permite que las flechas encuentren el carrusel-->
+         <div id="carrusel" class="carousel slide bg-dark">
+          
+         <div class="carousel-inner">
+             <div class="carousel-item active">
+             <img
+               src="IMG/Cartel de Bandas.jpg"
+               class="d-block w-85"
+               alt="Imagen de Cartel de banda">
+           </div>
+           <div class="carousel-item">
+             <img
+                src="IMG/imagenNatacion.jpg"
+                class="d-block w-100"
+                alt="Imagen de Natación">
+        </div>
+             <div class="carousel-item">
+             <img
+                src="IMG/Cine.jpg"
+                class="d-block w-100"
+                alt="Imagen de Cine">
+        </div>
+         </div>
+      
+      <button class="carousel-control-prev"
+             type="button"
+             data-bs-target="#carrusel"
+             data-bs-slide="prev"
+             aria-label="carrusel-control-prev-icon">
+             <span class="carrusel-control-prev-icon"
+             aria-hidden="true"></span>
+         </button>
+
+         <button class="carousel-control-next"
+                 type="button"
+                 data-bs-target="#carrousel"
+                 data-bs-slide="next"
+                 aria-label="Imagen Siguiente">
+                 <span class="carrousel-control-next-icon"
+                 aria-hidden="true"></span>
+        </button>
+     </div>
+     </section>
+
+
+    <!-- Chicos, este contenedor inicialmente está vacío.
+         JavaScript se encargará de agregar las imágenes.
+
+
+    <--=====================TARJETAS=========================-->
+     <section class="mt-4">
+      <h2 class="text-primary">Acerca de mis gustos/h2>
+        <div class="row g-3">
+        <!--Bootsrap divide el espacio en 12 partes 
+        col-12:una tarjeta por fila
+        col-md-6: dos tarjetas potr fila
+        col-lg-3:cuatro tarjetas por fila-->
+        <!--Tarjeta Basica Card crea el contenido-->
+        <div class="col-12 col-md-6 col-lg-3">
+
+        <--card-body crea el contenido de la tarjeta -- >
+             <div class="card-body>
+            <h5 class="card-title">Cartel de Bandas</h5>
+            <p class="card-text">Me gusta escuchar musica de estos cantantes de Banda</p>
+            <!-- Este enlace lleva a la tabla de mis planes -->
+            <a href="#planes" class="btn btn-primary"> Conoce mis Planes</a>
+               </div>
+         </div>
+         </div>
+      <!--tarjeta con imagen 
+        Usamos la imagen de mi Lista de Deseos-->
+        <div class"col-12 col-md-6 col-lg-3">
+           <div class="card-h-100>
+
+         <-- src es la ruta de la imagen, alt describe la imagen 
+          width="300" le da un ancho de 300 pixeles a la imagen-->
+                <img src="https://image.tmdb.org/t/p/w185/5fg98cVo7da7OIK45csdLSd4NaU.jpg"
+                 alt="Imagen de mi lista de Deseos"
+                 class="img-fluid">
+        
+                <div class="card-body">
+                  <h3 class="card-title">Cine</h3>
+                  <p class="card-text"> Me gusta mucho el cine y quiere ver la Pelicula de Cristeada.</p>
+                  <a href="#planes" class="btn btn-secondary">Conoce mis planes</a>
+                </div>
+            </div>
+         </div>
+
+            <!--Tarjeta con Imagen
+               Usamos la Imagen de Playa-->
+            <div class"col-12 col-md-6 col-lg-3">
+               <div class="card-h-100>
+
+               <img
+                   src=IMG/ImagenPlaya_Cancun.jpg"
+                   alt="IMG/Playa_Cancun.jpg"
+                   class="img-fluid"
+                 <div class="card-body"
+                   <h3 class="card-title"> Playa</h3>
+                 <p class="card-text">Me gusta mucho ir a la Playa</p>
+                <a href="#pasatiempos" class="btn btn-success"> Conoce mis Pasatiempos></a>
+            </div>
+        </div>
+    </div>
+ <!-- Tarjeta con Imagen
+        Usamos la imagen de Naturaleza
+        primary:success:verde,info:azul cielo,dark:cafe-->
+            <div class="col-12 col-md-6 col-lg-3">
+        <div class="card h-100 border-warning border-3 rounded-4">
+        <div class="card-header">
+            Una Imagen que representa la naturaleza
+        </div>
+        <img
+          src="IMG/imagenNaturaleza.jpg"
+          alt="Imagen de Naturaleza"
+          class="img-fluid">
+    <div class="card-body">
+      <h3 class="card-title">ImagenNaturaleza</h3>
+      <p class="card-text">Me gusta Admirar la Naturaleza</p>
+      <a href="#pasatiempos" class="btn btn-danger">Conoce mis Pasatiempos </a>
+        </div>
+     </div>
+ </div>
+</div>
+</section>
+
+
+<!-- =========== TIENDA =========== -->
+<section id="tienda" class="mt-4">
+
+    <h2 class="text-primary">Tienda de Ale</h2>
+    <p>Conoce mis productos de colección.</p>
+
+    <div class="row justify-content-center g-4 align-items-start">
+
+        <!-- =========== PRODUCTO =========== -->
+        <div class="col-12 col-md-6 col-lg-4">
+
+            <div class="card h-100" id="tarjetaProducto">
+
+                <img src="IMG/imagenHarryPotter.jpg"
+                     class="img-fluid"
+                     alt="Figura de colección de Harry Potter">
+
+                <div class="card-body text-center">
+
+                    <h5 class="card-title">
+                        Figura Especial de Harry Potter
+                    </h5>
+
+                    <p class="card-text">
+                        Figura de colección de Harry Potter
+                        con detalles especiales.
+                    </p>
+
+                    <h4 class="text-success">$1,500.00</h4>
+
+                    <p id="mensajeProducto"
+                       class="text-danger fw-bold"
+                       style="display:none;"
+                       aria-live="polite">
+                    </p>
+
+                    <button type="button"
+                            class="btn btn-success mt-2"
+                            id="seleccionarProducto">
+                        Seleccionar Producto
+                    </button>
+
+                    <button type="button"
+                            class="btn btn-danger mt-2"
+                            id="retirarProducto">
+                        Retirar Producto
+                    </button>
+
+                </div>
+            </div>
+        </div>
+
+        <section id="tienda" class="container my-5">
+    <h2 class="text-center mb-4">Mi tienda</h2>
+
+    <div class="row">
+        <!-- Producto -->
+        <div class="col-md-6">
+            <div id="tarjetaProducto" class="card p-3">
+                <img
+                    src="IMG/imagenHarryPotter.jpg"
+                    class="card-img-top"
+                    alt="Figura de Harry Potter"
+                >
+
+                <div class="card-body">
+                    <h3 class="card-title">Figura de Harry Potter</h3>
+                    <p class="card-text">$1,500.00</p>
+
+                    <p id="mensajeProducto" class="text-success" style="display:none;"></p>
+
+                    <button id="seleccionarProducto" type="button" class="btn btn-success">
+                        Agregar al carrito
+                    </button>
+
+                    <button id="retirarProducto" type="button" class="btn btn-danger">
+                        Retirar producto
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Carrito -->
+        <div class="col-md-6">
+            <div class="card p-3">
+                <h3>Carrito de compras</h3>
+
+                <p>Productos: <span id="contadorCarrito">0</span></p>
+
+                <p id="carritoVacio">Tu carrito está vacío.</p>
+
+                <ul id="listaCarrito" class="list-group mb-3"></ul>
+
+                <h4>Total: <span id="totalCarrito">$0.00</span></h4>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--   =======TESTIMONIOS=========-->
+<section id="testimonios" class="mt-4"
+  <h2 class="text-primary">Testimonios</h2>
+  <p class="text center">
+  Esto es lo que dicen los Testimonios </p>
+  <div class row g-3>
+    <!-- Testimonio 1-->
+  <div class="col-12 col-md-4">
+     <div classO="card h-100 text-center shoadow">
+        <div  class="card-body">
+        <img src="IMG/IMAGEN1.jpg"
+         width="60" pixeles 
+        class="rounded-circle mx-auto foto-testimonio"
+        alt="foto de testimonio 3">
+        <h5 class="card-text"> Erika Camacho
+           
+        </div>
+     </div>
+  </div>
+
+  <!============== TESTIMONIO 2  ============ -- >
+   <div class="col-12 col-md-4">
+     <div classO="card h-100 text-center shadow">
+        <div  class="card-body">
+        <img src="IMG/IMAGEN2.jpg"
+         width="60" pixeles 
+        class="rounded-circle mx-auto foto-testimonio"
+        alt="foto de testimonio 2">
+        <h5 class="card-title">Carla Martinez
+        <p class="card-text">
+        </div>
+     </div>
+   </div>
+   <!--=======TESTIMONIO 3=================-->
+    <div class="col-12 col-md-4">
+     <div classO="card h-100 text-center shohttpsadow">
+        <div  class="card-body">
+        <img 
+        src="IMG/ROSTRO-HOMBRE.webp"
+           width="60" pixeles 
+        class="rounded-circle mx-auto foto-testimonio"
+        alt="foto de testimonio 3">
+        <h5 class="card-text"> Jose Esquievel
+        </div>
+        </div>
+    </div>
+    
+<!-- LISTA NO ORDENADA-->
+ <section>
+    <h2 id="pasatiempos">Cosas que hago en mi tiempo libre</h2>
+<!--ul crea una lista no ordenada,li crea un elemento de la lista-->
+    <ul>
+        <li> Hacer ejercicio</li>
+        <li> Leer</li>
+        <li> Escuchar Podcast</li>
+        <li> Ver Peliculas</li>
+        <li>Ir de Comopras</li>
+    </ul>
+    </section>
+
+    <section id="galeriaInteractiva" class="container my-5">
+    <h2>Galería interactiva</h2>
+
+    <div class="input-group mb-3">
+        <input
+            type="url"
+            id="urlImagen"
+            class="form-control"
+            placeholder="Pega aquí la URL de una imagen"
+        >
+
+        <button id="agregarImagen" type="button" class="btn btn-primary">
+            Agregar imagen
+        </button>
+    </div>
+
+    <div id="contenedorGaleria" class="row g-3"></div>
+</section>
+
+    <!-- =========== TABS: PESTAÑAS ================= -->
+
+<section>
+
+    <h2>Conoce más sobre mis gustos</h2>
+
+    <!-- nav-tabs muestra los botones como pestañas -->
+    <ul class="nav nav-tabs">
+
+        <li class="nav-item">
+
+            <!-- data-bs-toggle="tab" activa las pestañas -->
+            <!-- data-bs-target conecta el botón con id="Natacion" -->
+            <!-- active indica la pestaña que aparece seleccionada -->
+            <button class="nav-link active"
+                    data-bs-toggle="tab"
+                    data-bs-target="#Natacion"
+                    type="button">
+                Natacion
+            </button>
+        </li>
+
+        <li class="nav-item">
+            <button class="nav-link"
+                    data-bs-toggle="tab"
+                    data-bs-target="#cine"
+                    type="button">
+                Cine
+            </button>
+        </li>
+
+        <li class="nav-item">
+            <button class="nav-link"
+                    data-bs-toggle="tab"
+                    data-bs-target="#naturaleza">
+                Naturaleza
+        </button>
+        </li>
+
+    </ul>
+
+    <!-- tab-conect contiene la iformcion de las pestañasw -->
+    <div class="tab-conect mt-3">
+
+        <!-- El id debe coincidir con el data-bs-target del botón -->
+        <!-- show active hace visible este contenido al iniciar -->
+        <div class="tab-pane fade show active" id="Natacion">
+            <p>Me gusta practicar la Natacion</p>
+        </div>
+
+        <!-- Este contenido aparece al seleccionar Naturaleza -->
+        <div class="tab-pane fade" id="Naturaleza">
+            <p>Me gusta observar la Naturaleza</p>
+        </div>
+
+        <!-- Este contenido aparece al seleccionar Cartel de Bandas -->
+        <div class="tab-pane fade" id="cartel de Banda">
+        <p>Me gusta escuchar musica de banda de estos artistas. </p>
+        </div>
+
+    </div>
+
+</section>
+
+ <-- LISTA ORDENADA -->
+ <section>
+  <h2 id="comidas">Mis comidas favoritas </h2>
+<!-- ol crea una lista ordenada, li crea un elemento de la lista-->
+ <ol>    
+            <li> Cortes de Carne </li>
+            <li> Ensaladas Frutales</li>
+            <li> Mariscos</li>
+  </ol>
+ </section>
+ <!-- TABLA-->
+ <h2 id ="#planes">Mis planes  para desconectarme </h2>
+<div class="table-table-border">
+ <table class ="table table-responsive">
+         <!-- tr crea una fila de la tabla,th crea un encabezado de la tabla -->
+        <tr>
+            <th>Tiempo disponible </th>
+            <th> Planes </th>
+            <th> Que necesito </th>
+            </tr>
+        
+          <!-- td crea una celda de la tabla-->
+           <tr>
+            <td> Tomar un Curso de IA</td>
+            <td> Conectarme a Ingles</td>
+            <td>Conocer un lugar Sola</td>
+      </tr>
+           <tr>
+            <td> Tomar un Curso de  Matematicas</td>
+            <td> Aprender un nuevo Idioma</td>
+            <td> Cumplir una meta </td>
+      </tr>
+           <tr>    
+           <td>tomar mi curso de Bolsas y Velas</td>
+           <td>Aprender cosas nuevas  de mi Religion </td>
+           <td>Ir a Natacion</td>
+     </tr>
+</table> 
+</div>
+
+<section id="pendientes" class="container my-5">
+    <h2>Lista de pendientes</h2>
+
+    <div class="input-group mb-3">
+        <input
+            type="text"
+            id="nuevaTarea"
+            class="form-control"
+            placeholder="Escribe una tarea"
+        >
+
+        <button id="agregarTarea" type="button" class="btn btn-primary">
+            Agregar tarea
+        </button>
+
+        <button id="eliminarTarea" type="button" class="btn btn-danger">
+            Eliminar última
+        </button>
+    </div>
+
+    <ul id="listaTareas" class="list-group">
+        <li class="list-group-item">Primera tarea</li>
+        <li class="list-group-item">Segunda tarea</li>
+        <li class="list-group-item">Tercera tarea</li>
+    </ul>
+</section>
+
+<!-- =========== OFFCANVAS: PANEL LATERAL ================= -->
+
+
+<!-- =========== LISTA INTERACTIVA DE PENDIENTES =========== -->
+
+<section id="pendientes"
+         class="mt-4 p-4 bg-white rounded-4 shadow-sm">
+
+    <h2 class="text-primary">
+
+        <i class="bi bi-list-check"></i>
+        Mis próximos planes
+
+    </h2>
+
+    <p>Agrega las actividades que te gustaría realizar.</p>
+
+    <!-- Chicos, input permite que el usuario
+    escriba una nueva actividad. -->
+
+    <label for="nuevaTarea" class="form-label">
+        Nueva actividad
+    </label>
+
+    <!-- input-group permite colocar el campo de texto
+    y el botón dentro de un mismo grupo. -->
+
+    <div class="input-group mb-3">
+
+        <input type="text"
+               class="form-control"
+               id="nuevaTarea"
+               placeholder="Escribe un nuevo pendiente...">
+
+        <button type="button"
+                class="btn btn-primary"
+                id="agregarTarea">
+
+            <i class="bi bi-plus-circle"></i>
+            Agregar
+
+        </button>
+
+    </div>
+
+    <!-- ul crea una lista no ordenada.
+    li representa cada elemento de nuestra lista.
+
+    Recuerden que cada id debe ser único.
+    Pueden personalizar las actividades
+    de acuerdo con sus propios gustos. -->
+
+    <ul id="listaTareas" class="list-group mb-3">
+
+        <li id="tarea1" class="list-group-item">
+            Ver la película de Rocky
+        </li>
+
+        <li id="tarea2" class="list-group-item">
+            Aprender más sobre JavaScript
+        </li>
+
+        <li id="tarea3" class="list-group-item">
+            Salir a pasear en moto
+        </li>
+
+    </ul>
+
+    <!-- JavaScript utilizará este botón para
+    eliminar el primer elemento de nuestra lista. -->
+
+    <button type="button"
+            class="btn btn-outline-danger"
+            id="eliminarTarea">
+
+        <i class="bi bi-trash"></i>
+        Eliminar primer pendiente
+
+    </button>
+
+</section>
+
+/* =========== CARRITO DE COMPRAS =========== */
+
+/* Chicos, getElementById permite seleccionar
+los elementos de nuestro HTML.
+
+Recuerden que los identificadores deben coincidir
+exactamente con los que escribimos en HTML. */
+
+const tarjeta = document.getElementById("tarjetaProducto");
+const seleccionar = document.getElementById("seleccionarProducto");
+const retirar = document.getElementById("retirarProducto");
+const mensaje = document.getElementById("mensajeProducto");
+
+const listaCarrito = document.getElementById("listaCarrito");
+const contadorCarrito = document.getElementById("contadorCarrito");
+const totalCarrito = document.getElementById("totalCarrito");
+const carritoVacio = document.getElementById("carritoVacio");
+
+/* Guardamos el precio de nuestro producto
+en una constante porque no cambiará. */
+
+const precioProducto = 1500;
+
+
+/* =========== FUNCIÓN ACTUALIZAR CARRITO =========== */
+
+/* Chicos, una función agrupa instrucciones
+que podemos ejecutar cada vez que las necesitemos. */
+
+function actualizarCarrito() {
+
+    /* children.length cuenta los elementos
+    que se encuentran dentro de nuestra lista. */
+
+    const cantidad = listaCarrito.children.length;
+
+    contadorCarrito.textContent = cantidad;
+
+    /* Multiplicamos la cantidad por el precio. */
+
+    const total = cantidad * precioProducto;
+
+    /* toLocaleString muestra el resultado
+    con formato de moneda mexicana. */
+
+    totalCarrito.textContent = total.toLocaleString("es-MX", {
+        style: "currency",
+        currency: "MXN"
+    });
+
+    /* if permite verificar si se cumple una condición. */
+
+    if (cantidad === 0) {
+
+        carritoVacio.style.display = "block";
+
+        /* Retiramos el borde verde del producto. */
+
+        tarjeta.classList.remove(
+            "border", "border-success", "border-3"
+        );
+
+    } else {
+
+        carritoVacio.style.display = "none";
+
+        /* Agregamos un borde verde al producto. */
+
+        tarjeta.classList.add(
+            "border", "border-success", "border-3"
+        );
+
+    }
+
+}
+
+
+/* =========== FUNCIÓN AGREGAR PRODUCTO =========== */
+
+function agregarProducto() {
+
+    /* createElement permite crear un nuevo
+    elemento HTML directamente desde JavaScript. */
+
+    const producto = document.createElement("li");
+
+    producto.textContent = "IMG/imagenHarryPotter.jpg - $1,500";
+
+    /* classList.add agrega clases de Bootstrap. */
+
+    producto.classList.add(
+        "list-group-item",
+        "list-group-item-success"
+    );
+
+    /* appendChild agrega un elemento dentro de otro.
+    En este caso, agregamos el producto al carrito. */
+
+    listaCarrito.appendChild(producto);
+
+    /* Mostramos un mensaje de color verde. */
+
+    mensaje.textContent = "¡Producto agregado al carrito!";
+
+    mensaje.classList.remove("text-danger");
+    mensaje.classList.add("text-success");
+
+    mensaje.style.display = "block";
+
+    /* Ejecutamos la función para actualizar
+    la cantidad y el precio de nuestro carrito. */
+
+    actualizarCarrito();
+
+}
+
+
+/* =========== FUNCIÓN RETIRAR PRODUCTO =========== */
+
+function retirarProducto() {
+
+    /* lastElementChild selecciona el último
+    elemento que se encuentra dentro de la lista. */
+
+    const ultimoProducto = listaCarrito.lastElementChild;
+
+    /* Verificamos que exista un producto para retirar. */
+
+    if (ultimoProducto) {
+
+        /* remove elimina un elemento del DOM. */
+
+        ultimoProducto.remove();
+
+        mensaje.textContent = "Producto retirado del carrito.";
+
+    } else {
+
+        mensaje.textContent = "El carrito está vacío.";
+
+    }
+
+    /* Mostramos un mensaje de color rojo. */
+
+    mensaje.classList.remove("text-success");
+    mensaje.classList.add("text-danger");
+
+    mensaje.style.display = "block";
+
+    actualizarCarrito();
+
+}
+
+
+/* =========== EVENTOS DEL CARRITO =========== */
+
+/* Chicos, addEventListener detecta cuando
+el usuario hace clic en nuestros botones.
+
+Cada botón ejecutará su función correspondiente. */
+
+seleccionar.addEventListener("click", agregarProducto);
+
+retirar.addEventListener("click", retirarProducto);
+
+/* =========== GALERÍA INTERACTIVA =========== */
+
+/* Seleccionamos nuestro campo de entrada,
+el botón y el contenedor de imágenes. */
+
+const urlImagen = document.getElementById("urlImagen");
+const agregarImagen = document.getElementById("agregarImagen");
+const galeria = document.getElementById("contenedorGaleria");
+
+
+agregarImagen.addEventListener("click", function() {
+
+    /* value obtiene el contenido escrito en el input.
+    trim elimina los espacios innecesarios. */
+
+    const url = urlImagen.value.trim();
+
+    /* Verificamos que el usuario escriba
+    una dirección web válida. */
+
+    if (url === "" || !urlImagen.checkValidity() ||
+        !/^https?:\/\//i.test(url)) {
+
+        alert("Escribe una URL válida.");
+        return;
+
+    }
+
+    /* Creamos un nuevo elemento de imagen. */
+
+    const imagen = document.createElement("img");
+
+    imagen.alt = "Imagen de mi galería";
+
+    /* Agregamos los estilos de CSS y Bootstrap. */
+
+    imagen.classList.add("imagen-galeria", "shadow-sm");
+
+    /* Creamos una columna para nuestra rejilla. */
+
+    const columna = document.createElement("div");
+
+    columna.classList.add("col");
+
+    /* Agregamos la imagen dentro de la columna. */
+
+    columna.appendChild(imagen);
+
+    /* Agregamos la columna a nuestra galería. */
+
+    galeria.appendChild(columna);
+
+    /* Si la imagen no carga, eliminamos su columna
+    y mostramos un mensaje al usuario. */
+
+    imagen.addEventListener("error", function() {
+
+        columna.remove();
+
+        alert("No se pudo cargar la imagen.");
+
+    });
+
+    /* src indica la dirección de nuestra imagen. */
+
+    imagen.src = url;
+
+    /* Limpiamos el campo para agregar otra imagen. */
+
+    urlImagen.value = "";
+
+});
+
+/* =========== LISTA INTERACTIVA DE PENDIENTES =========== */
+
+/* Chicos, seleccionamos los elementos
+que vamos a manipular desde JavaScript. */
+
+const nuevaTarea = document.getElementById("nuevaTarea");
+const agregarTarea = document.getElementById("agregarTarea");
+const eliminarTarea = document.getElementById("eliminarTarea");
+const listaTareas = document.getElementById("listaTareas");
+
+/* Utilizamos let porque este número cambiará.
+Comenzamos en 4 porque ya tenemos tres tareas. */
+
+let numeroTarea = 4;
+
+
+/* =========== AGREGAR PENDIENTE =========== */
+
+agregarTarea.addEventListener("click", function() {
+
+    /* Obtenemos el texto escrito por el usuario. */
+
+    const texto = nuevaTarea.value.trim();
+
+    /* Evitamos agregar una tarea vacía. */
+
+    if (texto === "") {
+
+        alert("Escribe un pendiente.");
+        return;
+
+    }
+
+    /* Creamos un nuevo elemento li. */
+
+    const tarea = document.createElement("li");
+
+    tarea.textContent = texto;
+
+    /* Asignamos un identificador único
+    a cada nueva tarea. */
+
+    tarea.id = "tarea" + numeroTarea;
+
+    /* ++ aumenta el número en una unidad. */
+
+    numeroTarea++;
+
+    /* Agregamos las clases de Bootstrap. */
+
+    tarea.classList.add(
+        "list-group-item",
+        "list-group-item-success"
+    );
+
+    /* Incorporamos la tarea a nuestra lista. */
+
+    listaTareas.appendChild(tarea);
+
+    /* Limpiamos el campo de texto. */
+
+    nuevaTarea.value = "";
+
+});
+
+
+/* =========== ELIMINAR PENDIENTE =========== */
+
+eliminarTarea.addEventListener("click", function() {
+
+    /* firstElementChild selecciona el primer
+    elemento que se encuentra dentro de la lista. */
+
+    const primeraTarea = listaTareas.firstElementChild;
+
+    /* Verificamos que todavía existan pendientes. */
+
+    if (primeraTarea) {
+
+        /* Eliminamos el elemento del DOM. */
+
+        primeraTarea.remove();
+
+    } else {
+
+        alert("Ya no tienes pendientes.");
+
+    }
+
+});
+
+<section class="mt-4">
+
+    <h2>Más información sobre mí</h2>
+
+    <!-- btn-primary da color al botón -->
+    <!-- data-bs-toggle="offcanvas" activa el panel lateral -->
+    <!-- data-bs-target conecta el botón con id="PanelAle"-->
+    <button class="btn btn-primary"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#panelAle">
+        Conoce más sobre Ale
+    </button>
+
+    <!-- offcanvas crea el panel desplegable -->
+    <!-- offcanvas-end indica que se abre desde la derecha -->
+    <!-- El id debe coincidir con el data-bs-target del botón -->
+    <div class="offcanvas offcanvas-end"
+         tabindex="-1"
+         id="panelAle"
+         aria-labelledby="tituloPanel">
+
+        <!-- Encabezado del panel -->
+        <div class="offcanvas-header">
+
+            <!-- Título que aparece dentro del panel -->
+            <h5 id="tituloPanel">Acerca de Ale</h5>
+
+            <!-- btn-close crea el botón X para cerrar -->
+            <!-- data-bs-dismiss="offcanvas" cierra el panel -->
+            <button type="button"
+                    class="btn-close"
+                    data-bs-dismiss="offcanvas"
+                    aria-label="Cerrar">
+            </button>
+
+        </div>
+
+        <!-- Contenido principal del panel -->
+        <div class="offcanvas-body">
+
+            <p>Me gusta la Natación, el cine y la  musica de banda.</p>
+
+            <p>También me gusta participar en la iglesia y bailar.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========== FORMULARIO DE GUSTOS ================= -->
+
+<!--Chicos, vamos a crear un formulario para conocer
+
+
+     los gustos y preferencias de quienes visitan nuestra página.
+     Utilizaremos HTML y las clases de Bootstrap que ya conocemos. -->
+
+<section class="mt-4 p-4 border rounded-3 bg-light">
+
+    <h2 class="text-center>¿Qué tanto tenemos en común? </h2>
+
+    <p class="text-center">Cuéntame un poco sobre ti y comparte tus gustos.</p>
+
+    <!-- form agrupa todos los campos de nuestro formulario -->
+    <!-- Por ahora no enviaremos información a una base de datos -->
+    <form id="formularioGustos">
+
+        <!-- =========== INPUT: NOMBRE ================= -->
+
+        <!-- Chicos, label muestra el nombre del campo -->
+        <!-- El atributo for se conecta con el id del input --> 
+        <label for="nombre" class="form-label">
+            ¿Cómo te llamas?
+        </label>
+
+        <!-- input permite escribir información -->
+        <!-- type="text" indica que recibiremos texto -->
+        <!-- form-control aplica el diseño de Bootstrap -->
+        <!-- required indica que debemos completar este campo -->
+        <input type="text"
+               class="form-control mb-3"
+               id="nombre"
+               placeholder="Escribe tu nombre"
+               required>
+
+        <!-- =========== SELECT: TEMA FAVORITO ================= -->
+
+        <!-- select permite elegir una opción de una lista -->
+        <label for="tema" class="form-label">
+            ¿Qué tema te gusta más?
+        </label>
+
+        <!-- form-select aplica el diseño de Bootstrap -->
+        <!-- Cada option representa una opción disponible -->
+        <select class="form-select mb-3" id="tema" required>
+
+            <option value=""selected disabled">
+                Selecciona una opción
+            </option>
+
+            <option value="Natacion">Natación</option>
+            <option value="cine">Cine</option>
+            <option value="musica">Musica</option>
+            <option value="Playa">Playa</option>
+
+        </select>
+
+
+        <!-- =========== CHECKBOX: PASATIEMPOS ================= -->
+
+        <!-- Chicos, checkbox permite seleccionar varias opciones -->
+        <!-- form-check es la clase de Bootstrap para este grupo -->
+
+        <p>¿Qué haces en tu tiempo libre?</p>
+
+        <div class="form-check">
+
+            <input class="form-check-input"
+                   type="checkbox"
+                   id="Natacion"
+                   checked>
+
+            <!-- for debe coincidir con id="Natacion" -->
+            <!-- checked indica que inicia seleccionada -->
+            <label class="form-check-label" for="Natacion">
+               Practicar Natacion
+            </label>
+
+        </div>
+
+        <div class="form-check">
+
+            <input class="form-check-input"
+                   type="checkbox"
+                   id="Netflix">
+
+            <label class="form-check-label" for="Netflix">
+                     Ver Peliculas
+                    </label>
+
+                </div>
+               
+                <div class="form-check mb-3">
+
+            <imput class="form-check-input"
+            type="checkbox"
+            id="Vacaciones">
+
+            <label class="form-check-label" for="Vacaciones">
+                   Salir de Vacaciones
+              </label>
+
+                </div>
+
+
+         <!=========  RADIO: MUSICA FAVORITA ================= -- >
+
+         <!--Chicos,radio permite seleccionar una sola opcion-->
+         <!--Todos Utilizan el mismo name="musica"-->
+         <!-- Esto hace que funcionen como un solo grupo -->
+         <p> Que musica prefieres</p>
+
+         <div class="fotm-check-imput">
+
+            <imput class="form-check-input"
+                   type="radio"
+                   name="musica"
+                   id="rock"
+                   checked>
+
+        <!-- checked selecciona Rock el abrir la Pagina-->
+         <label class="form-check-label" for="rock">
+              Rock
+        </label>
+
+        </div>
+
+        < div class="form-check">
+        <imput class="form-check-imput"
+                  type="radio"
+                   name="musica"
+                   id="pop">
+
+        <label class="form-check-label" for="pop">
+              Pop
+            </label>
+
+        </div>
+
+         <div class="form-check mb-3">
+        <imput class="form-check-imput"
+                   type="radio"
+                   name="musica"
+                   id="pop">
+
+        <label class="form-check-label" for="otro">
+                Otro Genero
+        </label>
+
+    </div>
+
+    <!--============= TEXTAREA:RECOMENDACION ================-->
+
+    <!-- textarea permite escribir textos de varias lineas-->
+     <!-- rows="3" indica la altura inicial del espacio-->
+}
+     < label for="recomendacion" class="form-label">
+         Recomiendame una pelicula, cancion o videojuego
+     </label>
+
+     <textarea class="form-control mb-3"
+                  id="recomendacion"
+                  rows="3"
+                  placeholder="Escribe aqui tu recomendacion.."> </textarea>
+                   
+        <!-- =========== BOTÓN DEL FORMULARIO ================= -->
+
+        <!-- type="submit" permite activar el envío del formulario -->
+        <!-- btn y btn-primary aplican el diseño de Bootstrap -->
+         <div class="d-flex-wrap gap-2">
+        <button type="submit" class="btn btn-primary">
+            Enviar respuestas
+        </button>
+        <!--resaet devuelve el formulario a sus valores iniciales-->
+        <button type="reset" class="bt btn-secondary">
+        Limpiar Formulario
+    </button>
+    
+    </div>
+
+    </form>
+
+</section>
+
+<!--=============== PIE DE PAGINA============= -->
+<!-- Flexbopx permite acomodarlos en otra linea 
+     gap-2 agrega separacion entre los elemntos -->
+<footer class="d-flex-wrap justify-content-between
+         aling-items-center gap-2 mt-4 p-3 bg-dark
+         text-white rounded-3">
+
+        <p class="mb-0"> Pagina de Ale   
+    
+        </p>
+       <!-- =========== REDES SOCIALES ================= -->
+
+<!-- Chicos, utilizaremos enlaces e iconos de Bootstrap.
+     target="_blank" abre el enlace en una pestaña nueva.
+     href indica la dirección de nuestra red social. -->
+
+<div class="redes-sociales d-flex gap-3">
+
+    <!-- Instagram -->
+    <a href="https://www.instagram.com/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="instagram"
+       aria-label="Instagram">
+        <i class="bi bi-instagram"></i>
+    </a>
+
+    <!-- TikTok -->
+    <a href="www.tiktok.com/@alejh212"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="tiktok"
+       aria-label="TikTok">
+        <i class="bi bi-tiktok"></i>
+    </a>
+
+    <!-- Facebook -->
+    <a href="https://www.facebook.com/share/1CLBKeWMAa/?mibextid=wwXIfr"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="facebook"
+       aria-label="Facebook">
+        <i class="bi bi-facebook"></i>
+    </a>
+
+    <!-- YouTube -->
+    <a href="https://www.youtube.com/"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="youtube"
+       aria-label="YouTube">
+        <i class="bi bi-youtube"></i>
+    </a>
+
+    <!-- WhatsApp -->
+    <a href="https://wa.me/527226779683?s=p"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="whatsapp"
+       aria-label="WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+</div>
+        <a href="#inicio" class="btn btn -ligth">
+            Volver al inicio
+        </a>
+        </footer>
+       </div>
+
+<!-- ACTIVIDAD 3.Cargamos el JavaScript de Bootstrap
+       Se usa en componentes interactivos,como los menus desplegables-->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+   
+src indica el nombre y la utilizacion del archivo
+mo olvides quew scrip debe de estar dentro de la misma carpeta de HTML-
+<scrip src="scrip"
+
+   
+
+
